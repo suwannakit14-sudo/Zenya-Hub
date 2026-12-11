@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090711">
+  <meta name="description" content="ZENYA HUB — Your digital workspace.">
+  <title>ZENYA HUB — Your Digital Workspace</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" aria-label="ZENYA HUB home"><span class="brand-mark">Z</span><span>ZENYA<span class="brand-light"> HUB</span><small>YOUR DIGITAL WORKSPACE</small></span></a>
+      <button class="mobile-close" id="closeSidebar" aria-label="Close menu">×</button>
+      <div class="side-label">WORKSPACE</div>
+      <button class="nav-item active" data-category="all"><span>⌂</span> Overview</button>
+      <button class="nav-item" data-category="developer"><span>⌘</span> Developer</button>
+      <button class="nav-item" data-category="network"><span>◉</span> Network</button>
+      <button class="nav-item" data-category="text"><span>¶</span> Text & Writing</button>
+      <button class="nav-item" data-category="security"><span>⬡</span> Security</button>
+      <button class="nav-item" data-category="productivity"><span>▦</span> Productivity</button>
+      <button class="nav-item" data-category="converter"><span>⇄</span> Converter</button>
+      <button class="nav-item" data-category="design"><span>✳</span> Design</button>
+      <div class="sidebar-bottom">
+        <div class="mini-card"><div class="mini-orb"></div><strong>Made for your workflow.</strong><p>Useful tools, one beautiful space.</p></div>
+        <div class="side-foot">ZENYA HUB <span>v1.0.0</span></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="menu-button" id="menuButton" aria-label="Open menu">☰</button>
+        <div class="breadcrumbs">Workspace <span>/</span> <b id="crumb">Overview</b></div>
+        <div class="top-actions"><span class="status-dot"></span><span class="status-text">All systems ready</span><button class="icon-button" id="themeButton" title="Toggle theme">◐</button></div>
+      </header>
+
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> THE ALL-IN-ONE TOOLKIT</div>
+          <h1>Make room for<br><span>better work.</span></h1>
+          <p>Your everyday digital tools, thoughtfully brought together. Search, create, calculate and get things done — all in one place.</p>
+          <div class="hero-actions"><button class="primary-button" id="exploreButton">Explore tools <span>↗</span></button><span class="hero-note">Free to use · Runs in your browser</span></div>
+        </div>
+        <div class="hero-art" aria-hidden="true"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="hero-core">Z<span>.</span></div><div class="float-chip chip-a">✦ &nbsp; Create</div><div class="float-chip chip-b">⌘ &nbsp; Build</div><div class="float-chip chip-c">◉ &nbsp; Explore</div></div>
+      </section>
+
+      <section class="stats-grid">
+        <div class="stat-card"><span class="stat-icon">▦</span><div><strong id="toolCount">30+</strong><small>USEFUL TOOLS</small></div></div>
+        <div class="stat-card"><span class="stat-icon">◈</span><div><strong>7</strong><small>COLLECTIONS</small></div></div>
+        <div class="stat-card"><span class="stat-icon">↗</span><div><strong>100%</strong><small>BROWSER BASED*</small></div></div>
+        <div class="stat-card"><span class="stat-icon">♡</span><div><strong id="favoriteCount">0</strong><small>YOUR FAVORITES</small></div></div>
+      </section>
+
+      <section class="tools-section" id="toolsSection">
+        <div class="section-heading"><div><div class="eyebrow">DISCOVER YOUR TOOLKIT</div><h2 id="sectionTitle">Explore all tools</h2><p>Small utilities that make everyday work feel effortless.</p></div><div class="view-label">CURATED FOR YOU <span>✦</span></div></div>
+        <div class="toolbar"><label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Search tools, categories..." autocomplete="off"><kbd>/</kbd></label><select id="sortSelect" aria-label="Sort tools"><option value="featured">Featured</option><option value="az">A to Z</option></select></div>
+        <div class="category-pills" id="categoryPills">
+          <button class="pill active" data-category="all">All tools <span>30</span></button>
+          <button class="pill" data-category="developer">Developer</button><button class="pill" data-category="network">Network</button><button class="pill" data-category="text">Text</button><button class="pill" data-category="security">Security</button><button class="pill" data-category="productivity">Productivity</button><button class="pill" data-category="converter">Converter</button><button class="pill" data-category="design">Design</button>
+        </div>
+        <div class="tools-grid" id="toolsGrid"></div>
+        <div class="empty-state hidden" id="emptyState"><div>⌕</div><h3>No tools found</h3><p>Try another keyword or category.</p></div>
+      </section>
+      <footer><div class="footer-brand"><span class="brand-mark small">Z</span> ZENYA HUB</div><span>Designed for focus. Built for everyone.</span><span>© <span id="year"></span> ZENYA</span></footer>
+    </main>
+  </div>
+  <div class="overlay" id="overlay"></div>
+  <div class="modal-backdrop" id="modalBackdrop" aria-hidden="true"><section class="tool-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal-top"><div><div class="eyebrow" id="modalCategory">TOOL</div><h2 id="modalTitle">Tool title</h2></div><button class="icon-button close-modal" id="closeModal" aria-label="Close">×</button></div><div id="modalBody" class="modal-body"></div><div class="modal-foot"><span>Runs locally in your browser</span><button class="text-button" id="modalDone">Done ↗</button></div></section></div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="assets/app.js"></script>
+</body>
+</html>
